@@ -1,5 +1,3 @@
-# ActoGraph V3 — Wiki
-
 Bienvenue sur le Wiki officiel du projet **ActoGraph V3**.
 
 ---
