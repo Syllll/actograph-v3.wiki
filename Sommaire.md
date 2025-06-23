@@ -3,7 +3,7 @@
 ## 📖 Sommaire
 
 - [Présentation générale](Présentation-générale)
-- [Définitions métier](Definitions-metier)
+- [Définitions métier](Définitions-métier)
 - [Installation](Installation) (TBC)
 - [Architecture technique](Architecture) (TBC)
 - [Contribution développeur](Contribution) (TBC)
