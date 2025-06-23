@@ -1,7 +1,3 @@
-Bienvenue sur le Wiki officiel du projet **ActoGraph V3**.
-
----
-
 ## 🧭 Présentation
 
 **ActoGraph** est un outil métier d’analyse ergonomique de l’activité humaine, développé initialement en 1995 par et pour les ergonomes et chercheurs en sciences humaines et sociales.  
