@@ -2,8 +2,8 @@
 
 ## 📖 Sommaire
 
-- [Présentation générale](Home)
+- [Présentation générale](Présentation-générale)
 - [Définitions métier](Definitions-metier)
-- [Installation](Installation)
-- [Architecture technique](Architecture)
-- [Contribution développeur](Contribution)
+- [Installation](Installation) (TBC)
+- [Architecture technique](Architecture) (TBC)
+- [Contribution développeur](Contribution) (TBC)
