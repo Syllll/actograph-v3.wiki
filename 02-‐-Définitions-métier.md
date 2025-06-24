@@ -1,5 +1,3 @@
-# ActoGraph V3 — Définitions métier
-
 Cette page rassemble les principaux concepts métiers utilisés dans le cadre d'ActoGraph V3, afin de faciliter la compréhension commune entre ergonomes, chercheurs, développeurs et contributeurs.
 
 ---
