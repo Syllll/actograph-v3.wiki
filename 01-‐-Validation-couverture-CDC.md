@@ -1,5 +1,3 @@
-# Validation de couverture du cahier des charges
-
 ## Objectif
 
 Cette page documente l’analyse croisée entre le cahier des charges fonctionnel (V3 - Février 2025) et le backlog opérationnel ActoGraph V3.
